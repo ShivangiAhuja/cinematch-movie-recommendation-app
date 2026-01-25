@@ -180,18 +180,6 @@ CineMatch/
 
 ---
 
-## 🤝 **Contributing**
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
 ## 📜 **License**
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -227,6 +215,6 @@ If you have any questions or feedback, please open an issue or email me.
 
 **If you found this project helpful, please ⭐ star this repository!**
 
-Made with ❤️ by [Shivangi]
+Made with ❤️ by Shivangi:)
 
 </div>
