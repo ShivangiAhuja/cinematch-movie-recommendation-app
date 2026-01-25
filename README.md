@@ -40,16 +40,17 @@ CineMatch is a modern web application that uses a weighted recommendation algori
 ## 🎥 **Screenshots**
 
 ### Home Page
-![CineMatch Home](./screenshots/home page.png)
+![CineMatch Home](./screenshots/homepage.png)
+![CineMatch Home](./screenshots/movies.png)
 
 ### Movie Details Modal
-![Movie Details](./screenshots/movies.png)
+![Movie Details](./screenshots/moviedetails.png)
 
 ### Bookmarks Panel
 ![Bookmarks](./screenshots/bookmarks.png)
 
 ### Dark Mode
-![Dark Mode](./screenshots/dark mode.png)
+![Dark Mode](./screenshots/darkmode.png)
 
 ### Filter Selection
 ![Filters](./screenshots/filters.png)
