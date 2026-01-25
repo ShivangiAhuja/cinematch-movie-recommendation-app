@@ -69,13 +69,6 @@ CineMatch is a modern web application that uses a weighted recommendation algori
 
 ---
 
-## 🚀 **Getting Started**
-
-### Prerequisites
-- Node.js 14+ and npm
-- TMDB API Key ([Get it here](https://www.themoviedb.org/settings/api))
-
----
 
 ## 🎯 **How It Works**
 
